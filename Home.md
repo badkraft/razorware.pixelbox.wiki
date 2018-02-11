@@ -1,4 +1,4 @@
-The PyLE microframework turns JSON markup into a Tkinter GUI:
+The PyLE Driver framework turns JSON markup into a Tkinter GUI:
 
 ![JSON markup to Tkinter GUI][json_to_gui]
 

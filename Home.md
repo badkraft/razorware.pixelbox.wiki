@@ -1,4 +1,4 @@
-The PyLE Driver framework turns JSON markup into a Tkinter GUI:
+Pixelbox is a Pythonic framework that transforms JSON markup into a Tkinter GUI:
 
 ![JSON markup to Tkinter GUI][json_to_gui]
 

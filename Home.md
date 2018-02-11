@@ -4,7 +4,7 @@ Pixelbox is a Pythonic framework that transforms JSON markup into a Tkinter GUI:
 
 ## Presenters
 PyLE Driver uses presenters, or contexts, to bind data and commands to graphic elements.
-A presenter provides a context for a view. The context is set automatically when a `context` reference is found in the resources section:
+A presenter provides a context for a view. The context is automatically set on the root/master view when a `context` reference is found in the resources section:
 
 ```json
 "resources": {

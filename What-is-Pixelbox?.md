@@ -1,10 +1,30 @@
-Pixelbox is a Pythonic framework that transforms JSON markup into a Tkinter GUI:
+Pixelbox is a Pythonic framework introducing two libraries. The first is PyLE Driver which transforms JSON markup into a Tkinter GUI:
 
 ![JSON markup to Tkinter GUI][json_to_gui]
 
+Header sample showing commented lines, packed parameter values and expanded parameter equivalent:
+```json
+{
+  "header": {
+    "#:0: "standard line comment - any valid character, string or number can follow the ':' as long as the key is unique",
+    "class": "sample.Sample",
+    "import": [],
+    "title": "Sample 3: Configure Window",
+    "#:1": "next line tells the interpreter to create a label called presenters",
+    "l:presenters": "m:test_app.presenters",
+    "#:2": "example of packed values in markup",
+    "size": "w:500 h:300",
+    "#:3": {
+      "#:0": "alternative size markup",
+      "size.w": 500,
+      "size.h": 300
+    }
+  }
+```
+
 ## Presenters
-PyLE Driver uses presenters, or contexts, to bind data and commands to graphic elements.
-A presenter provides a context for a view. The context is automatically set on the root/master view when a `context` reference is found in the resources section:
+PyLE Driver uses presenters, or (data) contexts, to bind data and commands to graphic elements.
+A presenter provides a context for a view's behavior. The context is automatically set on the root/master view when a `context` reference is found in the resources section:
 
 ```json
 "resources": {

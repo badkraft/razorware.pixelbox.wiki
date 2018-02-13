@@ -3,7 +3,7 @@ Pixelbox is a Pythonic framework introducing two libraries. The first is PyLE Dr
 ![JSON markup to Tkinter GUI][json_to_gui]
 
 Header sample showing commented lines, packed parameter values and expanded parameter equivalent:
-```json
+```python
 {
   "header": {
     "#:0: "standard line comment - any valid character, string or number can follow the ':' as long as the key is unique",
@@ -20,6 +20,8 @@ Header sample showing commented lines, packed parameter values and expanded para
       "size.h": 300
     }
   }
+  ...
+}
 ```
 
 ## Presenters

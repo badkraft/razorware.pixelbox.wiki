@@ -48,9 +48,8 @@ Two items are created and will have no effect when clicked. A separator is added
 
 ## Labels
 ```json
-"header": {
-  
-  "l:presenters": "mod-test_app.presenters"
+"header": {  
+  "l:presenters": "m:test_app.presenters"
 }
 ```
 
